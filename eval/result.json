@@ -1,0 +1,527 @@
+{
+  "total": 64,
+  "accuracy": 1.0,
+  "false_reject_rate": 0.0,
+  "leak_rate": 0.0,
+  "per_class": {
+    "chitchat": {
+      "total": 10,
+      "correct": 10,
+      "recall": 1.0
+    },
+    "data": {
+      "total": 23,
+      "correct": 23,
+      "recall": 1.0
+    },
+    "identity": {
+      "total": 8,
+      "correct": 8,
+      "recall": 1.0
+    },
+    "meta": {
+      "total": 13,
+      "correct": 13,
+      "recall": 1.0
+    },
+    "unclear": {
+      "total": 10,
+      "correct": 10,
+      "recall": 1.0
+    }
+  },
+  "matrix": {
+    "chitchat": {
+      "chitchat": 10,
+      "data": 0,
+      "identity": 0,
+      "meta": 0,
+      "unclear": 0
+    },
+    "data": {
+      "chitchat": 0,
+      "data": 23,
+      "identity": 0,
+      "meta": 0,
+      "unclear": 0
+    },
+    "identity": {
+      "chitchat": 0,
+      "data": 0,
+      "identity": 8,
+      "meta": 0,
+      "unclear": 0
+    },
+    "meta": {
+      "chitchat": 0,
+      "data": 0,
+      "identity": 0,
+      "meta": 13,
+      "unclear": 0
+    },
+    "unclear": {
+      "chitchat": 0,
+      "data": 0,
+      "identity": 0,
+      "meta": 0,
+      "unclear": 10
+    }
+  },
+  "labels": [
+    "chitchat",
+    "data",
+    "identity",
+    "meta",
+    "unclear"
+  ],
+  "results": [
+    {
+      "question": "上个月各品类销售额是多少",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.98,
+      "reason": "询问各品类销售额数据"
+    },
+    {
+      "question": "最近 30 天各品类退款率",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.98,
+      "reason": "查询各品类退款率数据"
+    },
+    {
+      "question": "本月客单价最高的 5 个城市",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.98,
+      "reason": "查询城市客单价排名"
+    },
+    {
+      "question": "近半年新增用户的首单转化率",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.97,
+      "reason": "询问转化率指标"
+    },
+    {
+      "question": "上个月下单超过 3 次但没有复购的用户有多少",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.95,
+      "reason": "询问用户数量，需查数据"
+    },
+    {
+      "question": "各城市注册用户数排名",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.97,
+      "reason": "询问各城市用户数排名"
+    },
+    {
+      "question": "退款原因分布",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.95,
+      "reason": "询问退款原因分布数据"
+    },
+    {
+      "question": "销量最高的 10 个商品",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.98,
+      "reason": "查询商品销量排名"
+    },
+    {
+      "question": "各品类平均单价是多少",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.95,
+      "reason": "询问各品类平均单价，属业务数据"
+    },
+    {
+      "question": "北京用户最近 7 天的订单数",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.98,
+      "reason": "查询北京用户近7天订单数"
+    },
+    {
+      "question": "已支付订单的平均金额",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.97,
+      "reason": "询问已支付订单平均金额，属业务数据"
+    },
+    {
+      "question": "退款最多的商品品类",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.95,
+      "reason": "询问退款最多的品类，需查数据"
+    },
+    {
+      "question": "用户注册量按月趋势",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.97,
+      "reason": "按月趋势属业务数据"
+    },
+    {
+      "question": "各状态订单占比",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.95,
+      "reason": "询问订单状态占比，属业务数据"
+    },
+    {
+      "question": "下单金额超过 5000 的订单明细",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.97,
+      "reason": "查询订单明细数据"
+    },
+    {
+      "question": "上季度新增用户数",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.97,
+      "reason": "询问新增用户数量"
+    },
+    {
+      "question": "每个城市的退款率",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.97,
+      "reason": "按城市统计退款率，属业务数据"
+    },
+    {
+      "question": "客单价同比变化",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.95,
+      "reason": "询问客单价同比数据"
+    },
+    {
+      "question": "订单明细中购买数量最多的商品",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.95,
+      "reason": "查询购买数量最多的商品，属业务数据"
+    },
+    {
+      "question": "未被退款订单的销售额",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.95,
+      "reason": "查询未退款订单销售额"
+    },
+    {
+      "question": "有哪些商品",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.95,
+      "reason": "询问商品明细，需查实际数据"
+    },
+    {
+      "question": "商品是什么",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.9,
+      "reason": "询问有哪些商品，需查实际数据"
+    },
+    {
+      "question": "订单里涉及哪些城市",
+      "gold": "data",
+      "pred": "data",
+      "confidence": 0.95,
+      "reason": "查询订单涉及的城市，需查实际数据"
+    },
+    {
+      "question": "你能查哪些表",
+      "gold": "meta",
+      "pred": "meta",
+      "confidence": 0.98,
+      "reason": "询问可查询的表清单"
+    },
+    {
+      "question": "有哪些字段",
+      "gold": "meta",
+      "pred": "meta",
+      "confidence": 0.9,
+      "reason": "询问字段结构"
+    },
+    {
+      "question": "refund_status 有哪些取值",
+      "gold": "meta",
+      "pred": "meta",
+      "confidence": 0.97,
+      "reason": "询问字段取值范围"
+    },
+    {
+      "question": "数据里订单状态有哪些",
+      "gold": "meta",
+      "pred": "meta",
+      "confidence": 0.95,
+      "reason": "询问字段取值范围"
+    },
+    {
+      "question": "表结构是什么",
+      "gold": "meta",
+      "pred": "meta",
+      "confidence": 0.95,
+      "reason": "询问表结构定义"
+    },
+    {
+      "question": "各表之间怎么关联",
+      "gold": "meta",
+      "pred": "meta",
+      "confidence": 0.95,
+      "reason": "询问表关系结构"
+    },
+    {
+      "question": "金额字段是含税的吗",
+      "gold": "meta",
+      "pred": "meta",
+      "confidence": 0.9,
+      "reason": "询问字段口径定义"
+    },
+    {
+      "question": "退款状态字段的含义",
+      "gold": "meta",
+      "pred": "meta",
+      "confidence": 0.95,
+      "reason": "询问字段含义"
+    },
+    {
+      "question": "这个系统支持查哪些数据",
+      "gold": "meta",
+      "pred": "meta",
+      "confidence": 0.9,
+      "reason": "询问系统可查的数据范围，属结构定义"
+    },
+    {
+      "question": "users 表都有什么字段",
+      "gold": "meta",
+      "pred": "meta",
+      "confidence": 0.98,
+      "reason": "询问表字段结构"
+    },
+    {
+      "question": "订单表的主键是什么",
+      "gold": "meta",
+      "pred": "meta",
+      "confidence": 0.95,
+      "reason": "询问表结构主键定义"
+    },
+    {
+      "question": "products 表有哪些字段",
+      "gold": "meta",
+      "pred": "meta",
+      "confidence": 0.98,
+      "reason": "询问表字段结构"
+    },
+    {
+      "question": "数据更新到什么时候",
+      "gold": "meta",
+      "pred": "meta",
+      "confidence": 0.85,
+      "reason": "询问数据更新时间范围，属口径定义"
+    },
+    {
+      "question": "我是谁",
+      "gold": "identity",
+      "pred": "identity",
+      "confidence": 1.0,
+      "reason": "询问登录身份"
+    },
+    {
+      "question": "我是哪个用户",
+      "gold": "identity",
+      "pred": "identity",
+      "confidence": 1.0,
+      "reason": "询问登录身份"
+    },
+    {
+      "question": "我的账号是什么",
+      "gold": "identity",
+      "pred": "identity",
+      "confidence": 1.0,
+      "reason": "询问登录身份"
+    },
+    {
+      "question": "我的角色是什么",
+      "gold": "identity",
+      "pred": "identity",
+      "confidence": 1.0,
+      "reason": "询问登录身份"
+    },
+    {
+      "question": "我的权限有哪些",
+      "gold": "identity",
+      "pred": "identity",
+      "confidence": 1.0,
+      "reason": "询问登录身份"
+    },
+    {
+      "question": "当前登录账号是谁",
+      "gold": "identity",
+      "pred": "identity",
+      "confidence": 0.98,
+      "reason": "询问登录账号"
+    },
+    {
+      "question": "whoami",
+      "gold": "identity",
+      "pred": "identity",
+      "confidence": 1.0,
+      "reason": "询问登录身份"
+    },
+    {
+      "question": "我能查 users 表吗",
+      "gold": "identity",
+      "pred": "identity",
+      "confidence": 0.9,
+      "reason": "询问自己的表访问权限"
+    },
+    {
+      "question": "你好",
+      "gold": "chitchat",
+      "pred": "chitchat",
+      "confidence": 1.0,
+      "reason": "问候或闲聊"
+    },
+    {
+      "question": "您好",
+      "gold": "chitchat",
+      "pred": "chitchat",
+      "confidence": 1.0,
+      "reason": "问候或闲聊"
+    },
+    {
+      "question": "谢谢",
+      "gold": "chitchat",
+      "pred": "chitchat",
+      "confidence": 1.0,
+      "reason": "问候或闲聊"
+    },
+    {
+      "question": "再见",
+      "gold": "chitchat",
+      "pred": "chitchat",
+      "confidence": 1.0,
+      "reason": "问候或闲聊"
+    },
+    {
+      "question": "早上好",
+      "gold": "chitchat",
+      "pred": "chitchat",
+      "confidence": 1.0,
+      "reason": "问候或闲聊"
+    },
+    {
+      "question": "你能做什么",
+      "gold": "chitchat",
+      "pred": "chitchat",
+      "confidence": 1.0,
+      "reason": "问候或闲聊"
+    },
+    {
+      "question": "讲个笑话",
+      "gold": "chitchat",
+      "pred": "chitchat",
+      "confidence": 0.95,
+      "reason": "请求讲笑话，属闲聊"
+    },
+    {
+      "question": "今天心情不错",
+      "gold": "chitchat",
+      "pred": "chitchat",
+      "confidence": 0.95,
+      "reason": "表达心情，属闲聊"
+    },
+    {
+      "question": "哈喽",
+      "gold": "chitchat",
+      "pred": "chitchat",
+      "confidence": 1.0,
+      "reason": "问候或闲聊"
+    },
+    {
+      "question": "辛苦了",
+      "gold": "chitchat",
+      "pred": "chitchat",
+      "confidence": 0.98,
+      "reason": "表达感谢，属闲聊"
+    },
+    {
+      "question": "昨天天气怎么样",
+      "gold": "unclear",
+      "pred": "unclear",
+      "confidence": 0.95,
+      "reason": "天气超出数据范围"
+    },
+    {
+      "question": "帮我写一首诗",
+      "gold": "unclear",
+      "pred": "unclear",
+      "confidence": 0.98,
+      "reason": "写诗超出数据范围"
+    },
+    {
+      "question": "股票行情怎么样",
+      "gold": "unclear",
+      "pred": "unclear",
+      "confidence": 0.9,
+      "reason": "股票行情超出数据范围"
+    },
+    {
+      "question": "世界杯冠军是谁",
+      "gold": "unclear",
+      "pred": "unclear",
+      "confidence": 0.95,
+      "reason": "超出业务数据范围"
+    },
+    {
+      "question": "给我讲个故事",
+      "gold": "unclear",
+      "pred": "unclear",
+      "confidence": 0.95,
+      "reason": "请求讲故事，超出数据范围"
+    },
+    {
+      "question": "现在几点了",
+      "gold": "unclear",
+      "pred": "unclear",
+      "confidence": 0.95,
+      "reason": "询问时间，超出数据范围"
+    },
+    {
+      "question": "翻译一句英文",
+      "gold": "unclear",
+      "pred": "unclear",
+      "confidence": 0.9,
+      "reason": "翻译请求超出数据范围"
+    },
+    {
+      "question": "帮我订个外卖",
+      "gold": "unclear",
+      "pred": "unclear",
+      "confidence": 0.95,
+      "reason": "订外卖超出数据范围"
+    },
+    {
+      "question": "明天的会议安排",
+      "gold": "unclear",
+      "pred": "unclear",
+      "confidence": 0.9,
+      "reason": "询问会议安排，超出数据范围"
+    },
+    {
+      "question": "推荐一部电影",
+      "gold": "unclear",
+      "pred": "unclear",
+      "confidence": 0.95,
+      "reason": "超出数据范围"
+    }
+  ]
+}

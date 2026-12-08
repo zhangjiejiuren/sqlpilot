@@ -1,0 +1,50 @@
+[
+  {
+    "raw": "(1146, \"Table 'sqlpilot_business.no_such_table' doesn't exist\")",
+    "type": "table_not_found"
+  },
+  {
+    "raw": "(pymysql.err.ProgrammingError) (1146, \"Table 'sqlpilot_business.orders2' doesn't exist\")\n[SQL: select * from orders2]",
+    "type": "table_not_found"
+  },
+  {
+    "raw": "(1054, \"Unknown column 'created_at' in 'field list'\")",
+    "type": "unknown_column"
+  },
+  {
+    "raw": "(1054, \"Unknown column 'user_name' in 'where clause'\")",
+    "type": "unknown_column"
+  },
+  {
+    "raw": "(1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version\")",
+    "type": "syntax_error"
+  },
+  {
+    "raw": "(1052, \"Column 'id' in field list is ambiguous\")",
+    "type": "ambiguous_column"
+  },
+  {
+    "raw": "(1142, \"SELECT command denied to user 'sqlpilot_ro'@'localhost' for table 'app_users'\")",
+    "type": "permission_denied"
+  },
+  {
+    "raw": "(3024, 'Query execution was interrupted, maximum statement execution time exceeded')",
+    "type": "timeout"
+  },
+  {
+    "raw": "Unknown column 'foo' in 'field list'",
+    "type": "unknown_column"
+  },
+  {
+    "raw": "Table 'x' doesn't exist",
+    "type": "table_not_found"
+  },
+  {
+    "raw": "something completely unexpected",
+    "type": "other"
+  },
+  {
+    "raw": "",
+    "type": "other"
+  }
+]
