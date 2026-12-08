@@ -2,7 +2,7 @@
 
 自然语言问数（Text-to-SQL）Agent：用中文提问，Agent 自己检索表结构、生成 SQL、安全校验、执行，出错自动重写，查不到时做归因，最后用中文解释结果。
 
-> 当前进度：账号与登录、数据库层、接口模型、SQL 安全校验（`guard`）、只读执行（`executor`）、模型客户端（`llm`）、SQL 生成（`generator`）、错误修复（`repair`）、空结果归因（`attribution`）、Schema 召回（`retriever`）、结果解释（`explainer`）、权限过滤（`permission`）、编排状态（`state`）、SSE 事件（`events`）、SQL 消息拼装（`prompts`）、编排层（`orchestrator`）、SSE 接口（`chat`）、会话回放接口（`sessions`）、Schema 查看（`schema`）、意图路由（`intent`）、前端三栏工作台（历史 / 对话 / 数据源与示例、回放与继续会话）已完成，共 263 条测试；问数主链路已闭环（前端 → `chat` → `orchestrator` → 能力层），意图路由评测已完成（64/64）。整体架构见 `docs/project-structure.md` 的「0.5 整体架构图」。
+> 当前进度：账号与登录、数据库层、接口模型、SQL 安全校验（`guard`）、只读执行（`executor`）、模型客户端（`llm`）、SQL 生成（`generator`）、错误修复（`repair`）、空结果归因（`attribution`）、Schema 召回（`retriever`）、结果解释（`explainer`）、权限过滤（`permission`）、编排状态（`state`）、SSE 事件（`events`）、SQL 消息拼装（`prompts`）、编排层（`orchestrator`）、SSE 接口（`chat`）、会话回放接口（`sessions`）、Schema 查看（`schema`）、意图路由（`intent`）、前端三栏工作台（历史 / 对话 / 数据源与示例、回放与继续会话）已完成，共 264 条测试；问数主链路已闭环（前端 → `chat` → `orchestrator` → 能力层），意图路由评测已完成（64/64）。整体架构见 `docs/project-structure.md` 的「0.5 整体架构图」。
 
 ---
 
@@ -28,8 +28,8 @@ sqlpilot/
 │   ├── core/           # 数据库引擎、JWT、LLM 客户端
 │   ├── models/         # SQLAlchemy 模型
 │   ├── api/v1/         # 路由
-│   ├── services/       # 业务能力（待实现）
-│   ├── agent/          # 编排层（待实现）
+│   ├── services/       # 能力层：意图路由、召回、生成、校验、执行、修复、归因、解释、权限
+│   ├── agent/          # 编排层：状态机、状态、事件、提示词
 │   └── static/         # 前端构建产物（自动生成）
 ├── tests/              # 单元测试
 ├── requirements.txt
@@ -143,6 +143,11 @@ seed 脚本已创建：
 | POST | `/api/v1/auth/login` | 登录，返回 JWT | ❌ |
 | GET | `/api/v1/auth/me` | 当前用户（刷新恢复登录态） | ✅ |
 | POST | `/api/v1/auth/logout` | 登出（204） | ❌ |
+| POST | `/api/v1/chat/stream` | 问数（SSE 流式） | ✅ |
+| GET | `/api/v1/sessions` | 会话列表 | ✅ |
+| GET | `/api/v1/sessions/{id}/turns` | 轮次与执行记录（回放） | ✅ |
+| DELETE | `/api/v1/sessions/{id}` | 删除会话 | ✅ |
+| GET | `/api/v1/schema` | 当前角色可见的表结构 | ✅ |
 
 ### 命令行验证
 
